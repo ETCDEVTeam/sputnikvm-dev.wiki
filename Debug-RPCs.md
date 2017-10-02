@@ -56,6 +56,7 @@ The second parameter is a trace configuration and is set with default value:
     disable_stack: false,
     disable_storage: false,
 }
+```
 
 #### Example Response
 
